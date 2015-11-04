@@ -42,7 +42,7 @@ Look at the difference between two commands, in Linux use colon(:) as separator 
 
     Command to set CLASSPATH in Unix/Linux
 
-export CLASSPATH= ${CLASSPATH}:/opt/Java/JDK1.6.18/lib
+    export CLASSPATH= ${CLASSPATH}:/opt/Java/JDK1.6.18/lib
 
 Also don't forget to include current directory, denoted by dot(.) to include in CLASSPATH, this will ensure that it will look first on current directory and if it found the class it will use that even if that class also exists in another directory which exists in CLASSPATH.
 

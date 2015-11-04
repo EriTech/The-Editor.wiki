@@ -2,4 +2,4 @@
 ####Runtime Environment - RE
 ####Tools & Tool APIs
 ####Language
-####Development Environment - DK
+####Development kit - DK

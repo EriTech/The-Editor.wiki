@@ -1,5 +1,5 @@
 ####Java HotSpot Client and Server VM
-####Java - Run Time Environment - JRE
+####Java - Runtime Environment - JRE
 ####Tools & Tool APIs
 ####Java - Language
 ####Java - Development Environment :JDK

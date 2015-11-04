@@ -45,3 +45,5 @@ Here are the steps to run a local version of a node module not an apm within Ato
     $ cd WHERE-YOU-CLONED-ATOM
     $ npm link atom-keymap
     $ atom # Should work!
+
+After this, you’ll have to npm install and apm rebuild when you make a change to the node module’s code.

@@ -28,3 +28,20 @@ Throughout the book we will use shortcut keybindings like cmd-shift-P to demonst
 You can use the Command Palette to look up the correct keybindings if it doesn’t work for some reason.
 
 This search-driven menu can do just about any major task that is possible in Atom. Instead of clicking around all the application menus to look for something, you can just hit cmd-shift-P and search for the command.
+
+
+#Developing Node Modules
+Atom contains a number of packages that are Node modules instead of Atom packages. If you want to make changes to the Node modules, for instance atom-keymap, you have to link them into the development environment differently than you would a normal Atom package.
+
+##Linking a Node Module Into Your Atom Dev Environment
+
+Here are the steps to run a local version of a node module not an apm within Atom. We’re using atom-keymap as an example:
+
+    $ git clone https://github.com/atom/atom-keymap.git
+    $ cd atom-keymap
+    $ npm install
+    $ npm link
+    $ apm rebuild # This is the special step, it makes the npm work with Atom's version of Node
+    $ cd WHERE-YOU-CLONED-ATOM
+    $ npm link atom-keymap
+    $ atom # Should work!
